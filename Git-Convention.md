@@ -1,4 +1,3 @@
-# Git Convention
 ## Branch
 1. Strategy
 - [ ] 사람별로 파기

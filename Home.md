@@ -14,3 +14,5 @@ Welcome to the Minishell wiki!
 [ref_1] [jseo님 정리글](https://bigpel66.oopy.io/library/42/inner-circle/10#fb35885b69614bbe864fd9b6c7c66d15)
 
 [ref_2] [daelee님 정리글](https://velog.io/@hidaehyunlee/minishell-1.-%EA%B3%BC%EC%A0%9C%EC%86%8C%EA%B0%9C-%EB%B0%8F-%EC%84%A0%ED%96%89%EC%A7%80%EC%8B%9D)
+
+[ref_3] [sham님 정리글](https://velog.io/@sham/minishell%EA%B3%BC-readline)

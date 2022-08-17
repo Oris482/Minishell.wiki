@@ -28,6 +28,8 @@
 > 18. ( )
 > 19. wildcard
 
+HereDoc이 실행되면 이전에 출력해야될 내용을 참다가(ls같은거) 뒤에 HereDoc까지 끝나야 출력을 해줌
+(<< "eof" cat > test -e > test2 && echo abc) | ls && echo abc | << "abc" cat > test3 -e
 
 
 ### 2022.08.16 (TUE)

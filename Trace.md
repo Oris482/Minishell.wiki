@@ -1,6 +1,17 @@
 ## 1주차(Week 34)
 ### 2022.08.21 (SUN)
 
+### 2022.08.19 (FRI)
+1. 렉서 토큰, 구조체 정의
+2. 파서 트리 구조 정리(연결리스트 + 이진 트리)
+3. 서브쉘 특이사항 공부
+4. 렉서 헤더 작성
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/60038526/185610825-5f094128-b50e-4955-94c9-b9bc37d73bab.png">
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/60038526/185611620-81973377-1c59-49b2-b97e-6acadce60263.jpg">
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/60038526/185614539-1876cfef-2d00-4ea3-a44b-966d76319578.jpg">
+
 
 ### 2022.08.17 (WED)
 1. 필로 평가 받기(jaesjeon)

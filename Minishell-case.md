@@ -29,3 +29,33 @@ bash-3.2$ echo $?
 ```
 : 1번 오류 -> ' 가 닫히지 않았는데 EOF가 와서 뜨는 오류
   2번 오류 -> 명령어에 EOF가 들어와서 뜨는 오류
+
+---
+### Add_history
+```bash-3.2$ '
+> ls
+> ls
+> ls
+> '
+bash:
+ls
+ls
+ls
+: command not found
+bash-3.2$ '
+ls
+ls
+ls
+'
+
+bash-3.2$ (
+> ls
+> ls
+> ls
+> )
+Desktop		Documents	Downloads	Library		Movies		goinfre
+Desktop		Documents	Downloads	Library		Movies		goinfre
+Desktop		Documents	Downloads	Library		Movies		goinfre
+bash-3.2$ ( ls; ls; ls; )
+```
+: (쌍)따옴표는 히스토리에 개행 그대로 들어가는데 괄호는 개행이 ;로 바뀌어서 히스토리에 들어감

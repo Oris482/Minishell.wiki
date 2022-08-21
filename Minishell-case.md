@@ -72,4 +72,4 @@ ho -n abc | ls
 bash-3.2$ ec$TEST
 abc | lsbash-3.2$
 ```
-- 환경변수($)해석은 모두 WORD 토큰으로 처리한다.
+- 환경변수($)해석은 모두 WORD 토큰으로 처리한다.(SPACE OR NEWLINE 기준)

@@ -2,6 +2,7 @@ Welcome to the Minishell wiki!
 
 # 💡 Info
 [Git Convention](https://github.com/Oris482/Minishell/wiki/Git-Convention)
+
 [Minishell case](https://github.com/Oris482/Minishell/wiki/Minishell-case)
 
 # 🎉 Trace

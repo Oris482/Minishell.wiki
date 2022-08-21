@@ -58,4 +58,6 @@ Desktop		Documents	Downloads	Library		Movies		goinfre
 Desktop		Documents	Downloads	Library		Movies		goinfre
 bash-3.2$ ( ls; ls; ls; )
 ```
-: (쌍)따옴표는 히스토리에 개행 그대로 들어가는데 괄호는 개행이 ;로 바뀌어서 히스토리에 들어감
+: (쌍)따옴표는 히스토리에 개행 그대로 들어가는데 
+  괄호는 1) 앞에 WORD가 있을 때 -> ;로 변환
+       2) 앞에 WORD가 없을 때 -> 공백으로 변환(필수는 아닌 듯)

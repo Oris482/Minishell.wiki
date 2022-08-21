@@ -62,3 +62,14 @@ bash-3.2$ ( ls; ls; ls; )
 - 괄호는 
 - 1) 앞에 WORD가 있을 때 -> ;로 변환
 - 2) 앞에 WORD가 없을 때 -> 공백으로 변환(필수는 아닌 듯)
+
+---
+### env($) 해석
+```
+bash-3.2$ export TEST="ho    -n     abc    |    ls"
+bash-3.2$ echo $TEST
+ho -n abc | ls
+bash-3.2$ ec$TEST
+abc | lsbash-3.2$
+```
+- 환경변수($)해석은 모두 WORD 토큰으로 처리한다.

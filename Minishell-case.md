@@ -27,8 +27,8 @@ bash: syntax error: unexpected end of file
 bash-3.2$ echo $?
 258
 ```
-: 1번 오류 -> ' 가 닫히지 않았는데 EOF가 와서 뜨는 오류
-  2번 오류 -> 명령어에 EOF가 들어와서 뜨는 오류
+- 1번 오류 -> ' 가 닫히지 않았는데 EOF가 와서 뜨는 오류
+- 2번 오류 -> 명령어에 EOF가 들어와서 뜨는 오류
 
 ---
 ### Add_history
@@ -58,6 +58,7 @@ Desktop		Documents	Downloads	Library		Movies		goinfre
 Desktop		Documents	Downloads	Library		Movies		goinfre
 bash-3.2$ ( ls; ls; ls; )
 ```
-: (쌍)따옴표는 히스토리에 개행 그대로 들어가는데 
-  괄호는 1) 앞에 WORD가 있을 때 -> ;로 변환
-       2) 앞에 WORD가 없을 때 -> 공백으로 변환(필수는 아닌 듯)
+- (쌍)따옴표는 히스토리에 개행 그대로 들어가는데 
+- 괄호는 
+- 1) 앞에 WORD가 있을 때 -> ;로 변환
+- 2) 앞에 WORD가 없을 때 -> 공백으로 변환(필수는 아닌 듯)

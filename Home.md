@@ -4,6 +4,8 @@ Welcome to the Minishell wiki!
 [Git Convention](https://github.com/Oris482/Minishell/wiki/Git-Convention)
 
 # 🎉 Trace
+[2022.08.23](https://github.com/Oris482/Minishell/wiki/Trace#20220823-tue)
+
 [2022.08.21](https://github.com/Oris482/Minishell/wiki/Trace#20220821-sun)
 
 [2022.08.19](https://github.com/Oris482/Minishell/wiki/Trace#20220819-fri)

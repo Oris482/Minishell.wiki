@@ -73,3 +73,36 @@ bash-3.2$ ec$TEST
 abc | lsbash-3.2$
 ```
 - 환경변수($)해석은 모두 WORD 토큰으로 처리한다.(SPACE OR NEWLINE 기준)
+
+```
+TEST=t  e  s  t
+USER=u  s  e  r
+
+"ab$TEST"'ddd'$USER
+--------------------
+"ab$TEST" -> " interpreter -> ab$ -> "option $ interpreter
+--------------------
+ab|t  e  s  t -> token_str : abt  e  s  t
+--------------------
+'ddd' -> ' interpreter -> ddd -> token_str : abt  e  s  tddd
+---------------------
+$USER -> no option $ interpreter
+---------------------
+u | s | e | r -> abt  e  s  tdddu | s | e | r""
+
+$USER'ddd'"ab$TEST"
+----------------------
+u | s | e | r -> ""u | s | e | rdddabt  e  s  t
+
+"" -> $ 해석할 때 옵션 달아서 넘기기 -> 하나의 노드만 반환됨
+'' -> 그냥 안에 내용 현재 노드에 붙이기
+$ -> 옵션 X -> 공백문자 기준으로 노드를 만들어서 연결리스트 만들기
+         옵션 O -> 전체 내용을 하나의 노드로 만들
+
+         나와서 반환 받은 노드의 내용을 현재 노드 내용 뒤에 붙이고
+         반환 받은 노드가 연결리스트 일 경우
+                현재 노드의 next를 백업 해 두고 반환 받은 노드의 next로 대체
+                next가 널일 때 까지 땡긴다음 백업해둔 주소를 next에 넣는다
+        반환 받은 노드가 단일 노드일 경우
+                별 다른 작업을 하지 않는다
+```

@@ -5,6 +5,8 @@ Welcome to the Minishell wiki!
 
 [Minishell Case](https://github.com/Oris482/Minishell/wiki/Minishell-case)
 
+[Bash Signals](https://github.com/Oris482/Minishell/wiki/Bash-Signals)
+
 # 🎉 Trace
 [2022.08.25](https://github.com/Oris482/Minishell/wiki/Trace#20220825-thr)
 

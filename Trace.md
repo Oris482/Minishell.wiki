@@ -6,6 +6,8 @@
 
 ### 2022.08.24 (WEN)
 1. 인터프리터 완성
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/60038526/186556746-45313167-ba0f-4ca4-b626-22ef8e1db733.jpg">
+
 2. 라이너-렉서-인터프리터 최종 동작  확인
 3. 파서 구현 시작 - 미뤄짐
 

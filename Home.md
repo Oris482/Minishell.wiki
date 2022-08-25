@@ -6,6 +6,10 @@ Welcome to the Minishell wiki!
 [Minishell Case](https://github.com/Oris482/Minishell/wiki/Minishell-case)
 
 # 🎉 Trace
+[2022.08.25](https://github.com/Oris482/Minishell/wiki/Trace#20220825-thr)
+
+[2022.08.24](https://github.com/Oris482/Minishell/wiki/Trace#20220824-wen)
+
 [2022.08.23](https://github.com/Oris482/Minishell/wiki/Trace#20220823-tue)
 
 [2022.08.21](https://github.com/Oris482/Minishell/wiki/Trace#20220821-sun)

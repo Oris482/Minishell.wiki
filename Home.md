@@ -28,3 +28,11 @@ Welcome to the Minishell wiki!
 [ref_3] [sham님 정리글](https://velog.io/@sham/minishell%EA%B3%BC-readline)
 
 [ref_4] [chanhalee님 정리글](https://sincerity.page/categories/42Seoul/minishell)
+
+[ref_5] [bash 공식 메뉴얼](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html)
+
+[ref_6] [Shell Grammar Rules] (https://pubs.opengroup.org/onlinepubs/009604499/utilities/xcu_chap02.html#tag_02_10_02)
+
+[ref_7] [GNU Readline] (https://tiswww.case.edu/php/chet/readline/readline.html)
+
+[ref_8] [SIGTTIN, SIGTTOU] (http://curiousthing.org/sigttin-sigttou-deep-dive-linux)

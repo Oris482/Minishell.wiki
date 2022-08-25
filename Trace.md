@@ -3,6 +3,10 @@
 1. lexer norm 정리
 2. 허용함수 래핑 완료
 3. 파서 구현 시작
+4. 해당 디렉토리 가져오기 함수
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/60354633/186616225-fb53d625-da30-4227-b3b1-5bae7b94df79.png">
+
+define 되어있어서 `struct dirent`에서 가져오기 확인해서 사용
 
 ### 2022.08.24 (WEN)
 1. 인터프리터 완성

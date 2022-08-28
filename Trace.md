@@ -21,6 +21,27 @@ files->n
 
 t_lx_token *node
 ```
+### 2022.08.26
+```
+/*
+             v
+input : hello*		< 39 line
+                v
+name  : hello123
+
+             v
+input : hello*			<< 41 line
+             v
+name  : hello
+
+              v
+input : hello*abc		<< 42 line
+
+              v
+name  : hello123abc		<< 43 line
+
+*/
+```
 
 ### 2022.08.25 (THU)
 1. lexer norm 정리

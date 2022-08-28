@@ -126,6 +126,13 @@ head 세팅
 //7. cur를 next가 NULL일 때 까지 맨 뒤로 땡김
 
 ```
+yasjeon 할일
+- [ ] 재귀 함수 md -> c언어 만들기 
+- [ ] ft_strjoin 만들기 
+
+minuski2 할일
+- [ ] is_matching_file wildcard_flag 만들기
+- [ ] 파일 하나로 합치기 
 
 ### 2022.08.27
 ```

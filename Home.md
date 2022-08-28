@@ -8,6 +8,11 @@ Welcome to the Minishell wiki!
 [Bash Signals](https://github.com/Oris482/Minishell/wiki/Bash-Signals)
 
 # 🎉 Trace
+
+[2022.08.28](https://github.com/Oris482/Minishell/wiki/Trace#20220828)
+
+[2022.08.27](https://github.com/Oris482/Minishell/wiki/Trace#20220827)
+
 [2022.08.25](https://github.com/Oris482/Minishell/wiki/Trace#20220825-thr)
 
 [2022.08.24](https://github.com/Oris482/Minishell/wiki/Trace#20220824-wen)

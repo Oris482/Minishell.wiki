@@ -89,7 +89,7 @@ head 세팅
 	if (cur_level == target_level)
 	{
 		while (files)
-			if (interpreted_str == NULL)
+			if (token_str != NULL)
 					cur_node 수정
 			else
 			{	

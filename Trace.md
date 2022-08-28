@@ -1,5 +1,132 @@
 ## 2주차(Week 35)
 
+### 2022.08.28
+```
+
+Function name : wildcard_translator
+Return value   : void
+Action		  : cur를 가지고 들어가서 해석한 값으로 바꾸고 맨 뒤로 땡겨줘야 됨
+Arguments	  : t_lx_token **cur, 
+
+example : **///***/*** <- token_str
+
+
+1. char	*_compress_wildcard(t_lx_token *cur)
+	1-1. '/' 압축
+	return : char *압축된 문자열 -> "*/*/*"
+
+2. split by '/'
+	*/, */, *
+
+3. 목표 계층 설정 : target_level
+	* 갯수 세기 - 1 -> 2
+
+4. pwd 설정
+
+head 세팅
+
+5. 재귀 함수 시작
+	Return value   : void
+	Action		  : 파일 경로/이름 연결리스트 만들어 줌
+	Arguments	  : t_lx_token **cur, const int target_level, int cur_level, char *pwd
+	재귀 탈출 조건 : cur_level == target_level(노드 생성) || cur_level < target_level && get_files_cur_pwd의 return이 NULL(생성 X)
+
+	prev -> cur(token : **/**/**/**)
+                interp : lexer.c
+	 
+	head(lexer.c) -> next(liner.c) -> ...
+
+	ft_strchr("/") : -> dir_flag
+
+	t_file	*get_files_cur_pwd(const char *cur_pwd, int dir_flag) : cur_pwd 파일/디렉토리 받아오기
+
+	int is_matching_file(char *input, t_file  * const files, int dir_flag) : cur_pwd 파일/디렉토리에서 text matching 되는 애들 t_file의 플래그 켜주기 
+		Arguments : input(*, */, word 가능), files
+
+	---------------------------------------------
+	/lexer/ 
+	ㄴlexer.c
+	ㄴliner.c
+    ㄴtest_dir/
+	    ㄴnice.c
+		ㄴpipe.c
+		ㄴmore_dir/
+			ㄴmore_nice.c
+			ㄴmore_pipe.c
+        ㄴabc_dir
+			ㄴabc_nice.c
+			ㄴabc_pipe.c
+    ㄴempty_dir/
+	---------------------------------------------
+	재귀 시작
+	input : */*/*
+	pwd : /lexer
+	target_level : 2
+	cur_level : 0
+	----------------------------------------------
+	1회차
+	pwd : /lexer
+	files-1 : /lexer/test_dir 
+	files-2 : /lexer/empty_dir
+	target_level : 2
+	cur_level : 0
+	----------------------------------------------
+	1-1회차
+	pwd : /lexer/test_dir
+	files-1 : /lexer/test_dir/more_dir
+	target_level : 2
+	cur_level : 1
+	----------------------------------------------
+	1-1-1회차
+	pwd : /lexer/test_dir/more_dir
+	files-1 : more_nice.c
+	files-2 : more_pipe.c
+	target_level : 2
+	cur_level : 2 -> 79 line
+	----------------------------------------------
+
+	files = *get_files_cur_pwd(const char *cur_pwd, int dir_flag)
+	if (cur_level == target_level)
+	{
+		while (files)
+			if (interpreted_str == NULL)
+					cur_node 수정
+			else
+			{	
+				------------------------------ 별도 함수
+				cur_node->next 에 malloc
+				cur_node->next 작성
+                cur_node->interpret_symbol 작성
+				cur_node->interpreted_str 작성
+				------------------------------
+				cur_node = cur_node->next
+			}
+        return ;
+	}
+	else -> dir_flag = TRUE
+	{
+		if (files == NULL)
+			return ;
+		else
+		{
+			while (files->n)
+			{
+				pwd 재설정
+				재귀 함수 호출(cur_level++, 바뀐 pwd)
+			}
+		}
+		return ;
+		// return 전에 pwd free
+	}
+	
+
+//6. 재귀에서 던져준 연결리스트 head의 interpreted_str, next를 cur에 입혀주고 head는 free
+6. cur 이중포인터로 넘겨서 해결
+
+//7. cur를 next가 NULL일 때 까지 맨 뒤로 땡김
+
+```
+
 ### 2022.08.27
 ```
 			  d

@@ -1,4 +1,27 @@
 ## 2주차(Week 35)
+
+### 2022.08.27
+```
+			  d
+working : [0][1][2][3]    [1] : test_dir/
+			  |     d          [0]   [1]   [2]    [3]           [4]
+			 [0][1][2][3][4]  a.out hello nice/ what.txt       test/
+			        |
+			       [0][1][2]			hello.c good.js lsl.a    who.c 
+
+working : [0][1][2][3]    [1] : test_dir/
+			  |     d          [0]   [1]
+			 [0]       [1]    nice/ test/
+			  |         |
+			 [0][1][2] [0]			hello.c good.js lsl.a
+files[0] --- files[2]
+
+files[1] --- files
+files->n
+
+t_lx_token *node
+```
+
 ### 2022.08.25 (THU)
 1. lexer norm 정리
 2. 허용함수 래핑 완료

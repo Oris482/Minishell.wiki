@@ -47,16 +47,16 @@ head 세팅
 	/lexer/ 
 	ㄴlexer.c
 	ㄴliner.c
-    ㄴtest_dir/
+        ㄴtest_dir/
 	    ㄴnice.c
-		ㄴpipe.c
-		ㄴmore_dir/
-			ㄴmore_nice.c
-			ㄴmore_pipe.c
+	    ㄴpipe.c
+	ㄴmore_dir/
+	    ㄴmore_nice.c
+	    ㄴmore_pipe.c
         ㄴabc_dir
-			ㄴabc_nice.c
-			ㄴabc_pipe.c
-    ㄴempty_dir/
+	    ㄴabc_nice.c
+	    ㄴabc_pipe.c
+        ㄴempty_dir/
 	---------------------------------------------
 	재귀 시작
 	input : */*/*

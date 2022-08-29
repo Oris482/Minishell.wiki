@@ -12,12 +12,12 @@
 - wildcard translator 제작 완료
 
 yasjeon 할일
-- [ ] 재귀 함수 md -> c언어 만들기 
-- [ ] ft_strjoin 만들기 
+- [x] 재귀 함수 md -> c언어 만들기 
+- [x] ft_strjoin 만들기 
 
 minuski2 할일
-- [ ] is_matching_file wildcard_flag 만들기
-- [ ] 파일 하나로 합치기 
+- [x] is_matching_file wildcard_flag 만들기
+- [x] 파일 하나로 합치기 
 
 
 ### 2022.08.28

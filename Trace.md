@@ -7,9 +7,10 @@
 - [ ] recursive_find_files files == NULL이면 return ;
 - [ ] Makefile lldb cp 부분 추가
 - [ ] ./*/ 앞부분 경로 들어왔을 시 대응 필요
+- [ ] 경로 바뀌었을 때 받을 수 있도록 해야 함. 지금은 현재 경로 내에 있는 것만?
 - [ ] ft_split `test*/` 예제 처리 ⇒ idx가 1까지만 증가해야 함
 - [ ] ft_strcnt cnt_flag 필요
-- [ ] 경로 바뀌었을 때 받을 수 있도록 해야 함. 지금은 현재 경로 내에 있는 것만?
+
 
 
 ### 2022.08.29

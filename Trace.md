@@ -11,13 +11,18 @@
 ### 2022.08.29
 - wildcard translator 제작 완료
 
-yasjeon 할일
-- [x] 재귀 함수 md -> c언어 만들기 
-- [x] ft_strjoin 만들기 
+< yasjeon 할일 >
+
+:heavy_check_mark: 재귀 함수 md -> c언어 만들기 
+
+:heavy_check_mark: ft_strjoin 만들기 
 
 minuski2 할일
-- [x] is_matching_file wildcard_flag 만들기
-- [x] 파일 하나로 합치기 
+
+:heavy_check_mark: is_matching_file wildcard_flag 만들기
+
+:heavy_check_mark: 파일 하나로 합치기 
+
 
 
 ### 2022.08.28

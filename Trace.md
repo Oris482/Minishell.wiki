@@ -8,6 +8,7 @@
 - [ ] Makefile lldb cp 부분 추가
 - [ ] ./*/ 앞부분 경로 들어왔을 시 대응 필요
 - [ ] ft_split `test*/` 예제 처리
+- [ ] ft_strcnt cnt_flag 필요
 : idx가 1까지만 증가해야 함
 
 ### 2022.08.29

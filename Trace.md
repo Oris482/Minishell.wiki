@@ -1,5 +1,25 @@
 ## 3주차(Week 36)
 
+### 20222.08.30
+
+## 에러 해결 부분 회의 필요
+- [ ] get_files_cur_pwd 함수 개수 0일 때 에러처리
+- [ ] recursive_find_files files == NULL이면 return ;
+- [ ] Makefile lldb cp 부분 추가
+- [ ] ./*/ 앞부분 경로 들어왔을 시 대응 필요
+
+### 2022.08.29
+- wildcard translator 제작 완료
+
+yasjeon 할일
+- [ ] 재귀 함수 md -> c언어 만들기 
+- [ ] ft_strjoin 만들기 
+
+minuski2 할일
+- [ ] is_matching_file wildcard_flag 만들기
+- [ ] 파일 하나로 합치기 
+
+
 ### 2022.08.28
 ```
 

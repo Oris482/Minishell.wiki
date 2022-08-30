@@ -120,3 +120,25 @@ echo ***
 
 '/'의 경우 해당 토큰 str에 '*'이 있을 때만 압축해서 매칭 시도
 ```
+---
+### ~(tilde) 해석
+```
+bash-3.2$ echo ~
+/Users/jaesjeon
+bash-3.2$ echo ~/
+/Users/jaesjeon/
+bash-3.2$ echo ~////
+/Users/jaesjeon////
+bash-3.2$ echo ~////$USER
+/Users/jaesjeon////jaesjeon
+bash-3.2$ echo ~abc
+~abc
+bash-3.2$ echo abc~
+abc~
+bash-3.2$ echo $~
+$~
+bash-3.2$ echo ABC$~ABC
+ABC$~ABC
+```
+- ~의 해석은 무조건 첫 글자로 와야하고, 뒤에 '\0' 문자나 '/' 문자의 경우에만 해석됨
+- $뒤에 ~가 오는 경우 환경변수로 해석되지 않고 그대로 문자로 처리됨

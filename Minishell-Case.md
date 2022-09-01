@@ -145,15 +145,14 @@ ABC$~ABC
 ---
 ### Parcing
 ```
-jaesjeon@c1r7s3 Minishell % export A=0
-jaesjeon@c1r7s3 Minishell % export A=123 | export A=345 && echo $A && echo $A
+bash-3.2$ export A=0
+bash-3.2$ export A=123 | export A=345 && echo $A && echo $A
+0
+0
+bash-3.2$ export A=123 | (export A=345 && echo $A && echo $A)
 345
 345
-jaesjeon@c1r7s3 Minishell % export A=0                                       
-jaesjeon@c1r7s3 Minishell % export A=123 | (export A=345 && echo $A && echo $A)
-345
-345
-jaesjeon@c1r7s3 Minishell % (export A=123 | export A=345) && echo $A && echo $A
+bash-3.2$ (export A=123 | export A=345) && echo $A && echo $A
 0
 0
 ```

@@ -156,3 +156,14 @@ bash-3.2$ (export A=123 | export A=345) && echo $A && echo $A
 0
 0
 ```
+---
+### && CMD
+```
+bash-3.2$ < a && cat -e
+abc
+abc$
+bash-3.2$ < a cat -e
+aaaa$
+```
+&&와 ||는 따로 fork를 하지 않고 현재 쉘에서 명령어를 순서, 조건에 맞게 실행
+위에서 && 이어줬음에도 cat이 

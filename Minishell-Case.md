@@ -142,3 +142,18 @@ ABC$~ABC
 ```
 - ~의 해석은 무조건 첫 글자로 와야하고, 뒤에 '\0' 문자나 '/' 문자의 경우에만 해석됨
 - $뒤에 ~가 오는 경우 환경변수로 해석되지 않고 그대로 문자로 처리됨
+---
+### Parcing
+```
+jaesjeon@c1r7s3 Minishell % export A=0
+jaesjeon@c1r7s3 Minishell % export A=123 | export A=345 && echo $A && echo $A
+345
+345
+jaesjeon@c1r7s3 Minishell % export A=0                                       
+jaesjeon@c1r7s3 Minishell % export A=123 | (export A=345 && echo $A && echo $A)
+345
+345
+jaesjeon@c1r7s3 Minishell % (export A=123 | export A=345) && echo $A && echo $A
+0
+0
+```

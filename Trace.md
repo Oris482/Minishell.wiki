@@ -1,5 +1,32 @@
 ## 3주차(Week 36)
 
+### 2022.09.02
+dollar tilde 혼합 사용 관련 오류 수정
+echo $ -> $
+
+// dollar chunk뒤에 널문자이면 dollar를 그대로 출력해줌
+
+관련해서 코드 수정 후 일관성 있는 동작으로 다시 수정
+
+*chunk 나누는 기준 다시 정리
+
+DOLLAR : interpret_symbol 만나면 그 전까지 잘라서 줌
+
+TILDE : 무조건 자신과 다음 글자만 가져감(무조건 2글자 chunk)
+
+*TILDE translator
+체크하는 부분
+1. token_str의 첫 글자가 ~인가
+2. chunk의 다음 글자가 널문자 또는 '/'인가
+
+=> 문제점 : ~/~/ ... 같은 경우 전부 해석 됨
+
+3. (추가) interpreted_str이 널인가
+
+// why? TILDE가 여러개의 경우 무조건 2글자씩 잘라서 해석하기 때문에 interpreted_str에는 값이 들어가있을 수 밖에 없음
+
+// 그래서 내 chunk가 token_str의 시작과 같은지 확인할 수 있게 됨
+
 ### 2022.09.01
 wildcard 해석 함수 완료
 파싱 시작

@@ -5,8 +5,9 @@ minsuki2 얘기
 2. lexer 함수 while 끝나고 priv연결 못함 cur이 마지막으로 가있지 않음
 ⇒ while문제 token_cur 추가
 3. 괄호가 )으로 닫힌거는 lexer 에러로 판단 하지 않는?
-
+4. priv 완성
 ![Screen Shot 2022-09-03 at 11 02 54 PM](https://user-images.githubusercontent.com/60354633/188273943-fc980392-3c70-429b-8d36-d508aaf6718c.png)
+5. 그냥 libft 폴더 만들면 안됨?
 
 
 ### 2022.09.02

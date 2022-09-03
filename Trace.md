@@ -1,4 +1,10 @@
 ## 3주차(Week 36)
+### 2022.09.03
+minsuki2 얘기
+1. _file_to_node 줄 수 + 가독성을 위해 continue 어떰?
+2. lexer 함수 while 끝나고 priv연결 못함
+3. 괄호가 )으로 닫힌거는 lexer 에러로 판단 하지 않는?
+
 
 ### 2022.09.02
 dollar tilde 혼합 사용 관련 오류 수정
@@ -26,6 +32,9 @@ TILDE : 무조건 자신과 다음 글자만 가져감(무조건 2글자 chunk)
 // why? TILDE가 여러개의 경우 무조건 2글자씩 잘라서 해석하기 때문에 interpreted_str에는 값이 들어가있을 수 밖에 없음
 
 // 그래서 내 chunk가 token_str의 시작과 같은지 확인할 수 있게 됨
+
+
+
 
 ### 2022.09.01
 wildcard 해석 함수 완료

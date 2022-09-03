@@ -2,7 +2,8 @@
 ### 2022.09.03
 minsuki2 얘기
 1. _file_to_node 줄 수 + 가독성을 위해 continue 어떰?
-2. lexer 함수 while 끝나고 priv연결 못함
+2. lexer 함수 while 끝나고 priv연결 못함 cur이 마지막으로 가있지 않음
+⇒ while문제 token_cur 추가
 3. 괄호가 )으로 닫힌거는 lexer 에러로 판단 하지 않는?
 
 

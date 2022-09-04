@@ -9,12 +9,20 @@ Welcome to the Minishell wiki!
 
 # 🎉 Trace
 
+
+## 3주차
+
 [2022.09.03](https://github.com/Oris482/Minishell/wiki/Trace#20220903)
 
 [2022.09.02](https://github.com/Oris482/Minishell/wiki/Trace#20220902)
 
 [2022.09.01](https://github.com/Oris482/Minishell/wiki/Trace#20220901)
 
+[2022.08.31](https://github.com/Oris482/Minishell/wiki/Trace#20220831)
+
+[2022.08.30](https://github.com/Oris482/Minishell/wiki/Trace#20220830)
+
+[2022.08.29](https://github.com/Oris482/Minishell/wiki/Trace#20220829)
 
 [2022.08.28](https://github.com/Oris482/Minishell/wiki/Trace#20220828)
 

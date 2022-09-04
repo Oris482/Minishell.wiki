@@ -1,4 +1,27 @@
 ## 3주차(Week 36)
+
+### 2022.09.04
+수정사항 팔로업
+
+맨 첫 노드의 prev에 해당 리스트 마지막 주소 넣기로 합의
+
+해야할 일
+
+- 리스트 핸들 함수 만들기
+1. cut_back
+2. pop_node
+3. 함수 포인터를 이용한 handle 함수(is_target_token(), apply_action())
+   1. is_target_token : AND_IF/OR_IF, PIPE
+   2.  apply_action : cut_back, pop_node
+
+- 트리 만들기
+> &&, ||
+
+> PIPE
+
+> [CMD -> REDIRECT, SIMPLE_CMD] OR [SUBSHELL -> 위에 작업 순서대로 다시]
+
+
 ### 2022.09.03
 minsuki2 얘기
 1. _file_to_node 줄 수 + 가독성을 위해 continue 어떰?

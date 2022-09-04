@@ -8,8 +8,8 @@
 해야할 일
 
 - 리스트 핸들 함수 만들기
-1. cut_back
-2. pop_node
+1. t_lx_token *cut_back_node(t_lx_token *cur_node)
+2. t_lx_token *pop_node(t_lx_token *cur_node)
 3. 함수 포인터를 이용한 handle 함수(is_target_token(), apply_action())
    1. is_target_token : AND_IF/OR_IF, PIPE
    2.  apply_action : cut_back, pop_node

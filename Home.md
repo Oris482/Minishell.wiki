@@ -61,3 +61,5 @@ Welcome to the Minishell wiki!
 [ref_7] [GNU Readline] (https://tiswww.case.edu/php/chet/readline/readline.html)
 
 [ref_8] [SIGTTIN, SIGTTOU] (http://curiousthing.org/sigttin-sigttou-deep-dive-linux)
+
+[ref_9] [Tree 구현 관련] (https://epicarts.tistory.com/163)

@@ -9,6 +9,8 @@ Welcome to the Minishell wiki!
 
 # 🎉 Trace
 
+## 4주차
+[2022.09.04](https://github.com/Oris482/Minishell/wiki/Trace#20220904)
 
 ## 3주차
 

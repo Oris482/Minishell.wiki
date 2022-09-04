@@ -1,4 +1,4 @@
-## 3주차(Week 36)
+## 4주차(Week 37)
 
 ### 2022.09.04
 수정사항 팔로업
@@ -21,6 +21,7 @@
 
 > [CMD -> REDIRECT, SIMPLE_CMD] OR [SUBSHELL -> 위에 작업 순서대로 다시]
 
+## 3주차(Week 36)
 
 ### 2022.09.03
 minsuki2 얘기

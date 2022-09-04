@@ -24,6 +24,7 @@ Welcome to the Minishell wiki!
 
 [2022.08.29](https://github.com/Oris482/Minishell/wiki/Trace#20220829)
 
+## 2주차
 [2022.08.28](https://github.com/Oris482/Minishell/wiki/Trace#20220828)
 
 [2022.08.27](https://github.com/Oris482/Minishell/wiki/Trace#20220827)

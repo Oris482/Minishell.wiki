@@ -6,6 +6,8 @@ minsuki2 수정사항
 -> (set_parentheses_flag 함수 안 쓰는데 그냥 대체?)
 2. 
 
+3. 자세한 close 케이스는 아래 주소에 정리 해놓음
+https://www.notion.so/2022-09-07-8015168806f944239811fae3ed2825e8
 
 
 ### 2022.09.04

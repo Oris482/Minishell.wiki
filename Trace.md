@@ -1,5 +1,12 @@
 ## 4주차(Week 37)
 
+### 2022.09.07
+minsuki2 수정사항
+1. liner 소괄호 에러 문제 해결... _cnt_parentheses_flag 함수 제작
+(set_parentheses_flag 함수 안 쓰는데 그냥 대체?)
+
+
+
 ### 2022.09.04
 수정사항 팔로업
 

@@ -9,7 +9,9 @@ minsuki2 수정사항
 1. liner 소괄호 에러 문제 해결... _cnt_parentheses_flag 함수 제작 \
 -> (set_parentheses_flag 함수 안 쓰는데 그냥 대체?)
 
-2. close error 함수 따로 제작 \
+2. close error 함수 따로 제작
+
+     <img width="555" alt="image" src="https://user-images.githubusercontent.com/60354633/188873812-5a06b148-1e99-4806-8bc3-92f0d7838b74.png">
 
 
 3. 자세한 close 케이스는 아래 주소에 정리 해놓음 \

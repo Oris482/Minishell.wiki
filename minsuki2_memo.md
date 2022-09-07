@@ -29,9 +29,9 @@ else if (c == '\"' && (!*quote_flag || *quote_flag == DQUOTE))
 
 
 ### basic case
-- [x] ''
-- [x] ""
-- [x] ()
+- [x] `''`
+- [x] `""`
+- [x] `()`
 
 ### Not Close case
 

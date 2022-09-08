@@ -1,8 +1,12 @@
 # mypark님 케이스
 
-```
+```shell
 echo a || (echo B && echo c | cat | cat -e) | cat && echo d
+```
+```shell
 (cat < a && echo b ) > b
+```
+```shell
 ((echo B | echo F) && (echo G) > a) | echo I
 ```
 

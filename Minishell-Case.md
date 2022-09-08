@@ -1,4 +1,7 @@
 
+```
+
+
 ## oflag case
 
 ### basic case
@@ -29,7 +32,11 @@ ls
 ```
 : 괄호는 개행을 ;로 대체해서 처리
 
----
+```shell
+bash: ((: ((((sleep 100)))): missing `)' (error token is "100))))")
+bash-3.2$ ((((((sleep 100))))))
+```
+
 ### EOF
 ```
 bash-3.2$ 'abc

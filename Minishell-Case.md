@@ -1,3 +1,10 @@
+# mypark님 케이스
+
+```
+echo a || (echo B && echo c | cat | cat -e) | cat && echo d
+(cat < a && echo b ) > b
+((echo B | echo F) && (echo G) > a) | echo I
+```
 
 ```
 

@@ -1,4 +1,5 @@
 Welcome to the Minishell wiki!
+hello
 
 # 💡 Info
 [Git Convention](https://github.com/Oris482/Minishell/wiki/Git-Convention)

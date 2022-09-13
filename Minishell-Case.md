@@ -1,3 +1,11 @@
+# export case
+```shell
+bash-3.2$ export -=3df
+bash: export: -=: invalid option
+export: usage: export [-nf] [name[=value] ...] or export -
+```
+
+
 # mypark님 케이스
 
 ```shell

@@ -4,7 +4,7 @@ a.out test/c.out 있을 때
 a.out -> command not found
 ./a.out -> 정상 실행
 b.out -> command not found
-./b.out -> No such files or directory
+./b.out -> No such file or directory
 test/c.out -> 정상 실행
 ```
 

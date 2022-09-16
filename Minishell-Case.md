@@ -1,4 +1,6 @@
 # execve case
+
+### 
 ```shell
 a.out test/c.out 있을 때
 a.out -> command not found
@@ -6,6 +8,12 @@ a.out -> command not found
 b.out -> command not found
 ./b.out -> No such file or directory
 test/c.out -> 정상 실행
+```
+
+### 디렉터리가 없을 때
+```shell
+bash-3.2$ /bin/df/ls
+bash: /bin/df/ls: Not a directory
 ```
 
 # export case

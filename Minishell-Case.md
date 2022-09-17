@@ -15,6 +15,11 @@ bash-3.2$ echo hi"$USER"
 himinsuki2
 ```
 
+```
+bash-3.2$ echo "$USER ?"
+minsuki2 ?
+```
+
 
 
 

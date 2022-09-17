@@ -1,5 +1,22 @@
-
 [junoh님-case](https://github.com/Oris482/Minishell/wiki/Minishell-Case#junoh님-case)
+# hard case
+```
+bash-3.2$ echo "$USER na"me
+minsuki2 name
+```
+
+```
+bash-3.2$ echo "$$USER"
+10884USER
+```
+
+```
+bash-3.2$ echo hi"$USER"
+himinsuki2
+```
+
+
+
 
 # execve case
 

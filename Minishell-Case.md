@@ -1,5 +1,5 @@
 
-[junoh님-case](https://github.com/Oris482/Minishell/wiki/Minishell-Case/_edit#junoh님-case)
+[junoh님-case](https://github.com/Oris482/Minishell/wiki/Minishell-Case#junoh님-case)
 
 # execve case
 
